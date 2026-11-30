@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="/__l5e/assets-v1/0a665fd6-fa6d-4b13-91b2-c714dd02d862/bleach_showreel_cover.jpg"/><link rel="preload" as="image" href="/__l5e/assets-v1/04040d90-acd3-4daa-873a-ef60b097e7e8/nexus_character_flipped.png"/><link rel="stylesheet" href="/assets/styles-Bx6PLG50.css" data-precedence="default"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&amp;family=Pixelify+Sans:wght@400;500;600;700&amp;display=swap" data-precedence="default"/><title>StraviX — Video Editor &amp; VFX Artist</title><meta name="author" content="StraviX"/><meta name="theme-color" content="#38bdf8"/><meta name="description" content="StraviX crafts high-retention gaming, anime and YouTube edits for creators like RaiStar, The RawKnee Games, LitFleet, I am Bixu and SarahGrace."/><meta property="og:title" content="StraviX — Video Editor &amp; VFX Artist"/><meta property="og:description" content="StraviX crafts high-retention gaming, anime and YouTube edits for creators like RaiStar, The RawKnee Games, LitFleet, I am Bixu and SarahGrace."/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="StraviX — Video Editor &amp; VFX Artist"/><meta name="twitter:description" content="StraviX crafts high-retention gaming, anime and YouTube edits for creators like RaiStar, The RawKnee Games, LitFleet, I am Bixu and SarahGrace."/><link rel="modulepreload" href="/assets/index-BOr40BYA.js"/><link rel="modulepreload" href="/assets/routes-B-KsEiXX.js"/><link rel="icon" href="/favicon.png?v=stravix" type="image/png"/><link rel="apple-touch-icon" href="/favicon.png?v=stravix"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+<style>
+	#lovable-badge {
+		--badge-bg: #1b1b1b;
+		--badge-text: #c5c1b9;
+		--badge-text-hover: #dcdad5;
+		--badge-radius: 6px;
+		--badge-padding: 8px;
+		--badge-gap: 6px;
+		--badge-shadow: 
+			0 0 0 1px rgba(0, 0, 0, 0.88),
+			0 1px 0 0 rgba(0, 0, 0, 0.04),
+			0 2px 2px -1px rgba(0, 0, 0, 0.08),
+			0 4px 4px -2px rgba(0, 0, 0, 0.08),
+			0 8px 8px -4px rgba(0, 0, 0, 0.08),
+			0 16px 16px -8px rgba(0, 0, 0, 0.08);
+		--badge-transition-duration: 0.2s;
+		--badge-transition-easing: cubic-bezier(0.16, 1, 0.32, 1);
+		--focus-color: #575ECF;
+		--focus-offset: 2px;
+		--focus-width: 2px;
+		
+		position: fixed;
+		bottom: 12px;
+		right: 12px;
+		height: 24px;
+		display: flex;
+		align-items: center;
+		z-index: 1000000;
+		background-color: var(--badge-bg) !important;
+		color: var(--badge-text) !important;
+		border-radius: var(--badge-radius);
+		box-shadow: var(--badge-shadow) !important;
+		font-size: 12px;
+		font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+		font-weight: 400 !important;
+		text-transform: none !important;
+		font-feature-settings: normal !important;
+		transform: translateZ(0);
+		will-change: transform, opacity;
+		transition: opacity var(--badge-transition-duration) var(--badge-transition-easing);
+	}
+
+	#lovable-badge.closing {
+		opacity: 0;
+		pointer-events: none;
+	}
+
+	#lovable-badge-cta {
+		display: flex;
+		align-items: baseline;
+		gap: var(--badge-gap);
+		box-sizing: border-box;
+		padding: 4px var(--badge-padding) 0;
+		height: 100%;
+		color: inherit;
+		text-decoration: none;
+		white-space: nowrap;
+		border-radius: var(--badge-radius) 0 0 var(--badge-radius);
+		transition: 
+			background-color var(--badge-transition-duration) ease,
+			color var(--badge-transition-duration) ease,
+			transform 0.1s ease;
+	}
+
+	#lovable-badge-cta:hover {
+		background: rgba(255, 255, 255, 0.04);
+		color: var(--badge-text-hover);
+	}
+
+	#lovable-badge-cta:active {
+		transform: scale(0.98);
+	}
+
+	#lovable-badge-cta:focus {
+		outline: none;
+	}
+
+	#lovable-badge-cta:focus-visible {
+		outline: var(--focus-width) solid var(--focus-color);
+		outline-offset: var(--focus-offset);
+		z-index: 1;
+	}
+
+	#lovable-badge-text {
+		line-height: 1;
+	}
+
+	/* The wordmark baseline sits at y=12 of the 16px logo; an empty 12px box
+	   makes that the flex baseline so the text aligns to it on any system font. */
+	#lovable-badge-logo {
+		position: relative;
+		display: block;
+		width: 52px;
+		height: 12px;
+	}
+
+	#lovable-badge-logo svg {
+		position: absolute;
+		top: 0;
+		left: 0;
+	}
+
+	#lovable-badge-divider {
+		width: 1px;
+		height: 24px;
+		background-color: rgba(255, 255, 255, 0.04);
+		flex-shrink: 0;
+	}
+
+	#lovable-badge-close {
+		width: 24px;
+		height: 24px;
+		min-width: 24px;
+		min-height: 24px;
+		cursor: pointer;
+		background: none;
+		border: none;
+		padding: 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 0 var(--badge-radius) var(--badge-radius) 0;
+		flex-shrink: 0;
+		transition: 
+			background-color var(--badge-transition-duration) ease,
+			transform 0.1s ease;
+	}
+
+	#lovable-badge-close:hover {
+		background: rgba(255, 255, 255, 0.04);
+	}
+
+	#lovable-badge-close:active {
+		transform: scale(0.92);
+	}
+
+	#lovable-badge-close:focus {
+		outline: none;
+	}
+
+	#lovable-badge-close:focus-visible {
+		outline: var(--focus-width) solid var(--focus-color);
+		outline-offset: calc(var(--focus-offset) * -1);
+		z-index: 1;
+	}
+
+	#lovable-badge-close svg path {
+		fill: var(--badge-text);
+		transition: fill var(--badge-transition-duration) ease;
+	}
+
+	#lovable-badge-close:hover svg path {
+		fill: var(--badge-text-hover);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		#lovable-badge,
+		#lovable-badge-cta,
+		#lovable-badge-close,
+		#lovable-badge-close svg path {
+			transition: none;
+		}
+		
+		#lovable-badge-cta:active,
+		#lovable-badge-close:active {
+			transform: none;
+		}
+	}
+
+	@media (prefers-contrast: high) {
+		#lovable-badge {
+			--badge-bg: #000;
+			--badge-text: #fff;
+			--badge-text-hover: #fff;
+			border: 2px solid currentColor;
+		}
+		
+		#lovable-badge-cta:focus-visible,
+		#lovable-badge-close:focus-visible {
+			outline-width: 3px;
+		}
+	}
+</style>
+<script defer src="/__l5e/events.1851fa895e86309c.js" data-artifact-kind="dwl_content_hash" data-artifact-id="98f83875d45be134e31c02a2a403fe2927662dc31a0d1cd8564a19138b693d57" data-commit-sha="c39fe2da93c827a6085512b7c69114587cfad93a" data-context-token="v1.eyJwcm9qZWN0X2lkIjoibG92cF8xeTl2eTFkeHExOGpncjQ5NWJ4ZHZyZmg2NSIsImFydGlmYWN0X2tpbmQiOiJkd2xfY29udGVudF9oYXNoIiwiYXJ0aWZhY3RfaWQiOiI5OGY4Mzg3NWQ0NWJlMTM0ZTMxYzAyYTJhNDAzZmUyOTI3NjYyZGMzMWEwZDFjZDg1NjRhMTkxMzhiNjkzZDU3IiwiY29tbWl0X3NoYSI6ImMzOWZlMmRhOTNjODI3YTYwODU1MTJiN2M2OTExNDU4N2NmYWQ5M2EiLCJleHAiOjE3OTg2NjkwOTR9.q90p_vhRtiB6zVO94Tpe0h8pwlsPy7sk77oGOxHD3pk" data-autocapture="1" data-consent="1"></script><meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_1y9vy1dxq18jgr495bxdvrfh65/e7acfd34087b2bd8fd9b426d98ac3236_1796034514806.png"><meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_1y9vy1dxq18jgr495bxdvrfh65/e7acfd34087b2bd8fd9b426d98ac3236_1796034514806.png"></head><body><!--$--><div class="relative w-full overflow-x-clip bg-void"><header><a href="#home" class="brand-pill" data-scrolled="false" aria-label="StraviX home"><span class="brand-text">StraviX</span></a><nav class="dock" data-scrolled="false" aria-label="Sections"><button type="button" class="dock-item" data-active="true" aria-label="home" aria-current="true" style="transform:scale(1)"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg><span class="dock-dot"></span><span class="dock-label">home</span></button><button type="button" class="dock-item" data-active="false" aria-label="work" style="transform:scale(1)"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business" aria-hidden="true"><path d="M12 12h.01"></path><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path><path d="M22 13a18.15 18.15 0 0 1-20 0"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg><span class="dock-label">work</span></button><button type="button" class="dock-item" data-active="false" aria-label="videos" style="transform:scale(1)"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-play" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path></svg><span class="dock-label">videos</span></button><button type="button" class="dock-item" data-active="false" aria-label="hire" style="transform:scale(1)"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-search" aria-hidden="true"><circle cx="10" cy="7" r="4"></circle><path d="M10.3 15H7a4 4 0 0 0-4 4v2"></path><circle cx="17" cy="17" r="3"></circle><path d="m21 21-1.9-1.9"></path></svg><span class="dock-label">hire</span></button></nav></header><section class="hero" id="home" aria-label="Intro"><div class="hero-media" aria-hidden="true"><img class="hero-cover" src="/__l5e/assets-v1/0a665fd6-fa6d-4b13-91b2-c714dd02d862/bleach_showreel_cover.jpg" alt=""/></div><div class="hero-overlay"></div><div class="hero-grain" style="background-image:url(/__l5e/assets-v1/25db1c36-37f9-47b8-8032-ab273a6cca91/grain.png)"></div><h1 class="sr-only">StraviX<!-- --> — Professional Video Editor &amp; Visual Effects Artist</h1><div class="hero-title-wrap"><canvas class="elastic-canvas" role="img" aria-label="StraviX"></canvas></div><div class="scroll-cue" aria-hidden="true"><span class="scroll-cue-text">SCROLL</span><span class="scroll-mouse"></span></div></section><main class="content-flow"><section class="clients-section" id="clients" aria-labelledby="clients-title"><div class="chassis"><div class="chassis-glow chassis-glow--cyan"></div><div class="chassis-glow chassis-glow--purple"></div><div class="chassis-lightbar"></div><span class="chassis-bracket chassis-bracket--tl"></span><span class="chassis-bracket chassis-bracket--tr"></span><span class="chassis-bracket chassis-bracket--bl"></span><span class="chassis-bracket chassis-bracket--br"></span><h2 id="clients-title" class="title-clients">Worked with</h2><div class="clients-grid"><a href="https://www.youtube.com/@raistar" target="_blank" rel="noreferrer" class="creator-card" data-open="false" data-featured="true" aria-label="View RaiStar channel" style="--creator-accent:#3fb8ff;--creator-glow:rgba(63, 184, 255, 0.55);--creator-bg:radial-gradient(circle at 50% 28%, rgba(63, 184, 255, 0.26) 0%, rgba(6, 22, 52, 0.92) 60%, #020814 100%)"><span class="creator-ring" aria-hidden="true"></span><span class="creator-backdrop"></span><span class="creator-glow"></span><span class="creator-cross creator-cross--tl">+</span><span class="creator-cross creator-cross--tr">+</span><span class="creator-cross creator-cross--bl">+</span><span class="creator-cross creator-cross--br">+</span><span class="creator-avatar"><img src="/__l5e/assets-v1/d76f32c1-d977-4eaf-a535-73c1620a9981/raistar_logo.jpg" alt="RaiStar photo" loading="lazy" referrerPolicy="no-referrer"/></span><span class="creator-info"><span class="creator-name">RaiStar</span><span class="creator-handle">@raistar</span><span class="creator-tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"></path></svg><span class="creator-count">12.9M<!-- --> Subscribers</span></span></span></a><a href="https://www.youtube.com/@sniperlordpro" target="_blank" rel="noreferrer" class="creator-card" data-open="false" data-featured="true" aria-label="View SniperLord channel" style="--creator-accent:#00c8ff;--creator-glow:rgba(0, 200, 255, 0.55);--creator-bg:radial-gradient(circle at 50% 28%, rgba(0, 200, 255, 0.24) 0%, rgba(4, 20, 40, 0.92) 60%, #01060f 100%)"><span class="creator-ring" aria-hidden="true"></span><span class="creator-backdrop"></span><span class="creator-glow"></span><span class="creator-cross creator-cross--tl">+</span><span class="creator-cross creator-cross--tr">+</span><span class="creator-cross creator-cross--bl">+</span><span class="creator-cross creator-cross--br">+</span><span class="creator-avatar"><img src="/__l5e/assets-v1/cc9c1ee5-5107-4c1a-8571-270db2e48777/sniperlord_logo.jpg" alt="SniperLord photo" loading="lazy" referrerPolicy="no-referrer"/></span><span class="creator-info"><span class="creator-name">SniperLord</span><span class="creator-handle">@sniperlordpro</span><span class="creator-tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"></path></svg><span class="creator-count">2.36M<!-- --> Subscribers</span></span></span></a><a href="https://www.youtube.com/@kattyskingdom" target="_blank" rel="noreferrer" class="creator-card" data-open="false" data-featured="true" aria-label="View Katty&#x27;s Kingdom channel" style="--creator-accent:#f7078e;--creator-glow:rgba(247, 7, 142, 0.55);--creator-bg:radial-gradient(circle at 50% 28%, rgba(247, 7, 142, 0.24) 0%, rgba(40, 4, 26, 0.92) 60%, #0d0108 100%)"><span class="creator-ring" aria-hidden="true"></span><span class="creator-backdrop"></span><span class="creator-glow"></span><span class="creator-cross creator-cross--tl">+</span><span class="creator-cross creator-cross--tr">+</span><span class="creator-cross creator-cross--bl">+</span><span class="creator-cross creator-cross--br">+</span><span class="creator-avatar"><img src="/__l5e/assets-v1/ef6e3008-c8dc-45e0-96cb-f9ff41a0f8b9/kattyskingdom_logo_white.jpg" alt="Katty&#x27;s Kingdom photo" loading="lazy" referrerPolicy="no-referrer"/></span><span class="creator-info"><span class="creator-name">Katty&#x27;s Kingdom</span><span class="creator-handle">@kattyskingdom</span><span class="creator-tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"></path></svg><span class="creator-count">835K<!-- --> Subscribers</span></span></span></a><a href="https://www.youtube.com/@riotffofficial" target="_blank" rel="noreferrer" class="creator-card" data-open="false" data-featured="true" aria-label="View RIOT FF channel" style="--creator-accent:#f01d47;--creator-glow:rgba(240, 29, 71, 0.55);--creator-bg:radial-gradient(circle at 50% 28%, rgba(240, 29, 71, 0.24) 0%, rgba(38, 4, 12, 0.92) 60%, #0c0105 100%)"><span class="creator-ring" aria-hidden="true"></span><span class="creator-backdrop"></span><span class="creator-glow"></span><span class="creator-cross creator-cross--tl">+</span><span class="creator-cross creator-cross--tr">+</span><span class="creator-cross creator-cross--bl">+</span><span class="creator-cross creator-cross--br">+</span><span class="creator-avatar"><img src="/__l5e/assets-v1/c7aaeb64-8601-48a0-a8de-ad67360df7fa/riotff_logo_white.jpg" alt="RIOT FF photo" loading="lazy" referrerPolicy="no-referrer"/></span><span class="creator-info"><span class="creator-name">RIOT FF</span><span class="creator-handle">@riotffofficial</span><span class="creator-tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"></path></svg><span class="creator-count">8.94M<!-- --> Subscribers</span></span></span></a><a href="https://www.youtube.com/@TPESPORTS1M" target="_blank" rel="noreferrer" class="creator-card" data-open="false" data-featured="true" aria-label="View TP ESPORTS channel" style="--creator-accent:#2f8dff;--creator-glow:rgba(47, 141, 255, 0.55);--creator-bg:radial-gradient(circle at 50% 28%, rgba(47, 141, 255, 0.24) 0%, rgba(5, 16, 42, 0.92) 60%, #010613 100%)"><span class="creator-ring" aria-hidden="true"></span><span class="creator-backdrop"></span><span class="creator-glow"></span><span class="creator-cross creator-cross--tl">+</span><span class="creator-cross creator-cross--tr">+</span><span class="creator-cross creator-cross--bl">+</span><span class="creator-cross creator-cross--br">+</span><span class="creator-avatar"><img src="/__l5e/assets-v1/cd7f36a1-5cc7-4021-8934-cfb208b32d8f/tp_esports_logo.jpg" alt="TP ESPORTS photo" loading="lazy" referrerPolicy="no-referrer"/></span><span class="creator-info"><span class="creator-name">TP ESPORTS</span><span class="creator-handle">@TPESPORTS1M</span><span class="creator-tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"></path></svg><span class="creator-count">1.14M<!-- --> Subscribers</span></span></span></a><a href="https://www.youtube.com/@kaal1267" target="_blank" rel="noreferrer" class="creator-card" data-open="false" data-featured="true" aria-label="View Kaal channel" style="--creator-accent:#a855f7;--creator-glow:rgba(168, 85, 247, 0.55);--creator-bg:radial-gradient(circle at 50% 28%, rgba(168, 85, 247, 0.24) 0%, rgba(26, 6, 46, 0.92) 60%, #08010f 100%)"><span class="creator-ring" aria-hidden="true"></span><span class="creator-backdrop"></span><span class="creator-glow"></span><span class="creator-cross creator-cross--tl">+</span><span class="creator-cross creator-cross--tr">+</span><span class="creator-cross creator-cross--bl">+</span><span class="creator-cross creator-cross--br">+</span><span class="creator-avatar"><img src="/__l5e/assets-v1/dccd7c9c-7c82-4ba1-aa77-c248f0dd9fe1/kaal1267_logo.jpg" alt="Kaal photo" loading="lazy" referrerPolicy="no-referrer"/></span><span class="creator-info"><span class="creator-name">Kaal</span><span class="creator-handle">@kaal1267</span><span class="creator-tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"></path></svg><span class="creator-count">71.7K<!-- --> Subscribers</span></span></span></a></div></div></section><section class="videos-section" id="videos" aria-labelledby="videos-title"><h2 id="videos-title" class="title-videos">Featured Videos</h2><div class="videos-grid"><button type="button" class="video-card" aria-label="Play featured video 1" style="--video-glow:rgba(255, 178, 0, 0.45)"><span class="video-card-glow"></span><span class="video-card-frame"><img src="/__l5e/assets-v1/95f7243f-6f90-49ca-a3db-dad7f4c1eed2/Z2tHDL31Ftk.jpg" alt="Featured video 1 thumbnail" loading="lazy"/><span class="video-card-shade"></span><span class="video-card-meta"><span class="video-play"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span></span></span></button><button type="button" class="video-card" aria-label="Play featured video 2" style="--video-glow:rgba(47, 141, 255, 0.45)"><span class="video-card-glow"></span><span class="video-card-frame"><img src="/__l5e/assets-v1/d955f188-8a0f-4b61-bd16-adac5e9009eb/qAykcZH0tPM.jpg" alt="Featured video 2 thumbnail" loading="lazy"/><span class="video-card-shade"></span><span class="video-card-meta"><span class="video-play"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span></span></span></button><button type="button" class="video-card" aria-label="Play featured video 3" style="--video-glow:rgba(0, 200, 255, 0.45)"><span class="video-card-glow"></span><span class="video-card-frame"><img src="/__l5e/assets-v1/9361ba7f-5c5d-428e-aacf-221a90b722c0/TMa4mEJNmPM.jpg" alt="Featured video 3 thumbnail" loading="lazy"/><span class="video-card-shade"></span><span class="video-card-meta"><span class="video-play"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span></span></span></button><button type="button" class="video-card" aria-label="Play featured video 4" style="--video-glow:rgba(240, 29, 71, 0.45)"><span class="video-card-glow"></span><span class="video-card-frame"><img src="/__l5e/assets-v1/10d467c2-0e1d-48db-9390-89f2f99aa976/Tcrm2Q0HObk.jpg" alt="Featured video 4 thumbnail" loading="lazy"/><span class="video-card-shade"></span><span class="video-card-meta"><span class="video-play"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span></span></span></button><button type="button" class="video-card" aria-label="Play featured video 5" style="--video-glow:rgba(47, 141, 255, 0.45)"><span class="video-card-glow"></span><span class="video-card-frame"><img src="/__l5e/assets-v1/b90a39f8-c004-46e4-b6b3-eed40bb89e5a/LzvirDn9o4s.jpg" alt="Featured video 5 thumbnail" loading="lazy"/><span class="video-card-shade"></span><span class="video-card-meta"><span class="video-play"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span></span></span></button><button type="button" class="video-card" aria-label="Play featured video 6" style="--video-glow:rgba(240, 29, 71, 0.45)"><span class="video-card-glow"></span><span class="video-card-frame"><img src="/__l5e/assets-v1/97064a5b-243a-47f8-9e15-6ce5622d6dcc/VoWqGZhYCJU.jpg" alt="Featured video 6 thumbnail" loading="lazy"/><span class="video-card-shade"></span><span class="video-card-meta"><span class="video-play"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span></span></span></button></div></section><section class="hire-section" id="hire" aria-label="Hire me"><div class="hire-glow hire-glow--cyan"></div><div class="hire-glow hire-glow--purple"></div><div class="hire-curtain"></div><div class="hire-stage"><div class="hire-text"><a class="hire-link" href="https://instagram.com/Stravixagency" target="_blank" rel="noreferrer"><span class="hire-word">Hire me</span><span class="hire-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a><p class="hire-tagline">Turn your ideas into <em>reality.</em></p></div><div class="hire-character" data-visible="false"><img src="/__l5e/assets-v1/04040d90-acd3-4daa-873a-ef60b097e7e8/nexus_character_flipped.png" alt="StraviX character"/></div></div><footer class="hire-footer"><div class="flex items-center gap-3"><a class="footer-icon" href="mailto:Contactstravix@gmail.com" aria-label="Email StraviX"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg></a><a class="footer-icon" href="https://instagram.com/Stravixagency" target="_blank" rel="noreferrer" aria-label="Instagram @Stravixagency"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a><a class="footer-icon" href="https://dsc.gg/stravix" target="_blank" rel="noreferrer" aria-label="Discord StraviX"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4.5a19 19 0 0 0-4 1.3C2.2 8.7 1.2 12 1.5 16a18 18 0 0 0 5.3 2.7l1.2-2.1m8-12.1a19 19 0 0 1 4 1.3c1.8 2.9 2.8 6.2 2.5 10.2a18 18 0 0 1-5.3 2.7L16 16.6M8 4.5l.6 1.4a17 17 0 0 1 6.8 0l.6-1.4M6 15.5a15 15 0 0 0 12 0"></path><ellipse cx="8.5" cy="11.7" rx="1" ry="1.5"></ellipse><ellipse cx="15.5" cy="11.7" rx="1" ry="1.5"></ellipse></svg></a></div><span>© <!-- -->2026<!-- --> <!-- -->StraviX</span></footer></section></main></div><script>(function(a,f){let l;try{l=JSON.parse(sessionStorage.getItem(a)||"{}")}catch{return}const n=l?.[f||history.state?.__TSR_key];let c=!1;for(const t in n){const e=n[t],o=e?.scrollX,s=e?.scrollY;if(Number.isFinite(o)&&Number.isFinite(s)){if(t==="window")scrollTo(o,s),c=!0;else if(t)try{const r=document.querySelector(t);r&&(r.scrollLeft=o,r.scrollTop=s)}catch{}}}if(c)return;const i=location.hash.slice(1);if(i){const t=history.state?.__hashScrollIntoViewOptions??!0;if(t){const e=document.getElementById(i);e&&e.scrollIntoView(t)}return}scrollTo(0,0)})("tsr-scroll-restoration-v1_3");document.currentScript.remove()</script><!--/$--><script data-tsr-stream-part="">(self.$R=self.$R||{})["tsr"]=[];self.$_TSR={h(){this.hydrated=!0,this.c()},e(){this.streamEnded=!0,this.c()},c(){this.hydrated&&this.streamEnded&&(delete self.$_TSR,delete self.$R.tsr)},p(e){this.initialized?e():this.buffer.push(e)},buffer:[]};$_TSR.router=($R=>$R[0]={manifest:$R[1]={routes:$R[2]={__root__:$R[3]={preloads:$R[4]=["/assets/index-BOr40BYA.js"],scripts:$R[5]=[$R[6]={attrs:$R[7]={type:"module",async:!0,src:"/assets/index-BOr40BYA.js"}}]},"/":$R[8]={preloads:$R[9]=["/assets/routes-B-KsEiXX.js"]}}},matches:$R[10]=[$R[11]={i:"__root__ ",u:1796077094541,s:"success",ssr:!0},$R[12]={i:"  ",u:1796077094541,s:"success",ssr:!0}]})($R["tsr"]);$_TSR.e();{let s=document.currentScript,p;while((p=s.previousElementSibling)&&p.hasAttribute('data-tsr-stream-part'))p.remove();s.remove()}</script><script type="module" async="" src="/assets/index-BOr40BYA.js"></script><script>document.currentScript.remove();/*$tsr-stream-boundary*/</script>
+<aside
+	id="lovable-badge"
+	role="complementary"
+	dir="ltr"
+	lang="en"
+	aria-label="Edit with Lovable">
+	<a
+		id="lovable-badge-cta" 
+		target="_blank" 
+		href="https://lovable.dev/projects/lovp_1y9vy1dxq18jgr495bxdvrfh65?utm_source=lovable-badge"
+		rel="noopener nofollow"
+		aria-label="Edit with Lovable">
+		<span id="lovable-badge-text">Edit with</span>
+		<span id="lovable-badge-logo"><svg xmlns="http://www.w3.org/2000/svg" width="52" height="16" fill="none" viewBox="0 0 52 16">
+  <path fill="#FCFBF8" fill-rule="evenodd" d="M20.318 5.25c.643 0 1.206.14 1.69.418a2.81 2.81 0 0 1 1.118 1.191c.266.513.4 1.115.4 1.807s-.134 1.296-.4 1.812a2.81 2.81 0 0 1-1.118 1.193c-.484.278-1.047.418-1.69.418s-1.208-.14-1.695-.418a2.85 2.85 0 0 1-1.125-1.193c-.262-.516-.393-1.12-.393-1.812s.131-1.294.393-1.807a2.848 2.848 0 0 1 1.125-1.191c.487-.279 1.052-.418 1.695-.418Zm0 1.425c-.27 0-.504.076-.7.228-.193.147-.34.37-.443.67-.102.295-.153.66-.153 1.093 0 .435.05.801.153 1.1.102.3.25.524.443.676.196.147.43.22.7.22.27 0 .502-.073.694-.22.193-.152.341-.375.443-.67.103-.299.153-.667.153-1.106 0-.65-.112-1.145-.337-1.481a1.08 1.08 0 0 0-.953-.51ZM32.7 5.25c.61 0 1.127.1 1.549.3.422.197.74.48.953.849.217.368.325.809.325 1.32v2.704c0 .29.02.562.062.812.044.245.108.4.19.466V12h-1.935a5.895 5.895 0 0 1-.105-.684 7.745 7.745 0 0 1-.02-.228 2.293 2.293 0 0 1-.151.203c-.205.242-.47.437-.793.584-.32.143-.685.215-1.094.215-.406 0-.77-.08-1.094-.24a1.845 1.845 0 0 1-.756-.682 1.984 1.984 0 0 1-.27-1.045c0-.606.178-1.069.535-1.388.356-.324.87-.534 1.542-.633l1.125-.16c.225-.032.403-.074.534-.123a.622.622 0 0 0 .288-.196.549.549 0 0 0 .093-.327.65.65 0 0 0-.11-.367.702.702 0 0 0-.32-.27c-.14-.07-.31-.105-.51-.105-.32 0-.576.083-.768.251-.193.164-.298.39-.314.676h-1.923c.016-.434.147-.82.393-1.155.25-.34.596-.604 1.039-.792.442-.189.954-.283 1.535-.283Zm.99 3.498a.98.98 0 0 1-.215.14 2.49 2.49 0 0 1-.584.178l-.473.092c-.315.061-.553.156-.713.283-.155.127-.233.305-.233.534 0 .23.084.412.252.547.168.135.383.203.645.203s.494-.058.694-.173c.201-.118.355-.282.461-.49.11-.21.166-.448.166-.714v-.6Zm4.526-2.375c.065-.125.138-.243.221-.349.197-.25.437-.44.719-.571.282-.135.6-.203.952-.203.528 0 .988.138 1.377.412.389.275.688.67.896 1.186.21.512.314 1.12.314 1.824 0 .7-.107 1.309-.32 1.825-.213.512-.518.906-.915 1.18-.393.275-.854.412-1.383.412-.352 0-.667-.062-.946-.184a1.832 1.832 0 0 1-.7-.554 2.2 2.2 0 0 1-.234-.383V12h-1.843V3h1.862v3.373Zm1.284.296c-.274 0-.51.085-.707.253-.192.163-.338.397-.436.7a3.376 3.376 0 0 0-.148 1.05c0 .406.05.759.148 1.058.098.299.243.53.436.694.197.164.433.246.707.246.279 0 .512-.082.7-.246.193-.164.336-.395.43-.694.099-.3.148-.652.148-1.058 0-.405-.05-.757-.147-1.056-.095-.299-.238-.53-.43-.694a1.015 1.015 0 0 0-.7-.253Zm9.416-1.419c.602 0 1.136.131 1.604.393.466.262.829.643 1.086 1.143.263.5.394 1.097.394 1.794 0 .25-.002.449-.006.596H47.51c.018.288.071.538.164.75a1.3 1.3 0 0 0 .491.596c.214.13.465.196.757.196.319 0 .583-.082.792-.246.209-.167.34-.403.393-.706h1.862a2.48 2.48 0 0 1-.485 1.235 2.54 2.54 0 0 1-1.051.805c-.439.188-.949.283-1.53.283-.655 0-1.225-.125-1.708-.375a2.672 2.672 0 0 1-1.13-1.143c-.267-.508-.4-1.137-.4-1.887 0-.712.14-1.327.418-1.843a2.86 2.86 0 0 1 1.155-1.186c.491-.27 1.051-.405 1.678-.405Zm-.044 1.345c-.274 0-.516.068-.725.203a1.29 1.29 0 0 0-.479.59 2.045 2.045 0 0 0-.132.498h2.562a1.873 1.873 0 0 0-.138-.602 1.061 1.061 0 0 0-.418-.516 1.243 1.243 0 0 0-.67-.173Z" clip-rule="evenodd"/>
+  <path fill="#FCFBF8" d="m26.605 9.995 1.342-4.566h1.924L27.628 12h-2.07l-2.33-6.57h1.98l1.397 4.565Zm-13.013.143h2.256c1.632 0 1.421 1.837 1.418 1.861h-5.603V3h1.93v7.138Zm31.516 1.861h-1.862V3h1.862v8.999Z"/>
+  <path fill="url(#a)" fill-rule="evenodd" d="M2.7 3c1.492 0 2.7 1.192 2.7 2.663v1.012h.9c1.49 0 2.7 1.192 2.7 2.662S7.791 12 6.3 12H0V5.663C0 4.193 1.209 3 2.7 3Z" clip-rule="evenodd"/>
+  <defs>
+    <radialGradient id="a" cx="0" cy="0" r="1" gradientTransform="matrix(-1.54236 7.07838 -10.231 -2.15602 4.627 5.022)" gradientUnits="userSpaceOnUse">
+      <stop offset=".106" stop-color="#FE7B02"/>
+      <stop offset=".394" stop-color="#FE3F21"/>
+      <stop offset=".608" stop-color="#F858BC"/>
+      <stop offset=".929" stop-color="#575ECF"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+</span>
+	</a>
+	
+	<span id="lovable-badge-divider" aria-hidden="true"></span>
+	
+	<button 
+		id="lovable-badge-close"
+		aria-label="Dismiss"
+		title="Dismiss"
+		type="button">
+		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" aria-hidden="true">
+			<path d="M10.646 4.646a.5.5 0 1 1 .707.708L8.707 8l2.646 2.646a.5.5 0 1 1-.707.707L8 8.707l-2.646 2.646a.5.5 0 1 1-.708-.707L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708L8 7.293l2.646-2.647Z"/>
+		</svg>
+	</button>
+</aside>
+<script>
+	(() => {
+		if (window.self !== window.top || navigator.userAgent.includes('puppeteer')) {
+			const badge = document.querySelector('#lovable-badge');
+			if (badge) {
+				badge.style.display = 'none';
+			}
+			return;
+		}
+
+		const closeButton = document.querySelector('#lovable-badge-close');
+		if (closeButton) {
+			closeButton.addEventListener('click', function(event) {
+				event.preventDefault();
+				event.stopPropagation();
+				const badge = document.querySelector('#lovable-badge');
+				if (badge) {
+					badge.classList.add('closing');
+					setTimeout(function() {
+						if (badge) {
+							badge.style.display = 'none';
+						}
+					}, 240);
+				}
+			});
+		}
+	})();
+</script>
+</body></html>
